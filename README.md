@@ -16,9 +16,8 @@ This repository documents my independent security research, vulnerability discov
 
 | CVE ID | Vendor | Product | Status |
 |---|---|---|---|
-| CVE-2026-71975 | SoftwareZon | myShop | Pending publication |
-| CVE-2026-71976 | SoftwareZon | myShop | Pending publication |
-
+| CVE-2026-71975 | SoftwareZon | myShop | Published (2026-12-16) |
+| CVE-2026-71976 | SoftwareZon | myShop | Published (2026-12-16) |
 ## Responsible Disclosure
 
 All vulnerabilities documented in this repository follow coordinated vulnerability disclosure practices.
